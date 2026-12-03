@@ -1,0 +1,24 @@
+﻿# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Cloned Open Wearables deployment (managed independently)
+open-wearables/
+
+# Local SQLite evaluation scorecard database
+data/
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / SvelteKit
+node_modules/
+.svelte-kit/
+build/
+dist/
